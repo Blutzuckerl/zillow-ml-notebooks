@@ -1,0 +1,23 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Notebook
+.ipynb_checkpoints/
+
+# Large datasets / generated artifacts
+Input.zip
+input/
+downloads/
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
